@@ -1,0 +1,74 @@
+{
+  "contrato_pago": [
+    {
+      "numero_contrato": "CTR-001",
+      "cedula_usuario": "1723456789",
+      "monto_mensual": "$45.00",
+      "fecha_pago": "2026-12-03",
+      "estado_pago": "Pagado a tiempo (hasta el 5)"
+    },
+    {
+      "numero_contrato": "CTR-002",
+      "cedula_usuario": "1724567890",
+      "monto_mensual": "$45.00",
+      "fecha_pago": "2026-12-05",
+      "estado_pago": "Pagado a tiempo (hasta el 5)"
+    },
+    {
+      "numero_contrato": "CTR-003",
+      "cedula_usuario": "1725678901",
+      "monto_mensual": "$50.00",
+      "fecha_pago": "2026-12-08",
+      "estado_pago": "Atrasado (paso el 5)"
+    },
+    {
+      "numero_contrato": "CTR-004",
+      "cedula_usuario": "1726789012",
+      "monto_mensual": "$45.00",
+      "fecha_pago": "2026-12-02",
+      "estado_pago": "Pagado a tiempo (hasta el 5)"
+    },
+    {
+      "numero_contrato": "CTR-005",
+      "cedula_usuario": "1727890123",
+      "monto_mensual": "$50.00",
+      "fecha_pago": "Sin pago",
+      "estado_pago": "Pendiente (vencido)"
+    },
+    {
+      "numero_contrato": "CTR-006",
+      "cedula_usuario": "1728901234",
+      "monto_mensual": "$45.00",
+      "fecha_pago": "2026-12-04",
+      "estado_pago": "Pagado a tiempo (hasta el 5)"
+    },
+    {
+      "numero_contrato": "CTR-007",
+      "cedula_usuario": "1729012345",
+      "monto_mensual": "$45.00",
+      "fecha_pago": "2026-12-07",
+      "estado_pago": "Atrasado (paso el 5)"
+    },
+    {
+      "numero_contrato": "CTR-008",
+      "cedula_usuario": "1730123456",
+      "monto_mensual": "$40.00",
+      "fecha_pago": "2026-12-01",
+      "estado_pago": "Pagado a tiempo (hasta el 5)"
+    },
+    {
+      "numero_contrato": "CTR-009",
+      "cedula_usuario": "1731234567",
+      "monto_mensual": "$45.00",
+      "fecha_pago": "Sin pago",
+      "estado_pago": "Pendiente (vencido)"
+    },
+    {
+      "numero_contrato": "CTR-010",
+      "cedula_usuario": "1732345678",
+      "monto_mensual": "$40.00",
+      "fecha_pago": "2026-12-05",
+      "estado_pago": "Pagado a tiempo (hasta el 5)"
+    }
+  ]
+}

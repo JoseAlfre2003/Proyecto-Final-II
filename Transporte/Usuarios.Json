@@ -1,0 +1,74 @@
+{
+  "usuarios": [
+    {
+      "usuario": "Mateo Paredes",
+      "cedula": "1723456789",
+      "edad": 14,
+      "ruta": "Guamani - Av. Maldonado y Calle S51",
+      "registro_pago": { "fecha_pago": "2026-12-03", "estado": "Pagado a tiempo (hasta el 5)" }
+    },
+    {
+      "usuario": "Sofia Villacis",
+      "cedula": "1724567890",
+      "edad": 12,
+      "ruta": "Caupicho - Av. Leonidas Dubles",
+      "registro_pago": { "fecha_pago": "2026-12-05", "estado": "Pagado a tiempo (hasta el 5)" }
+    },
+    {
+      "usuario": "Sebastian Morales",
+      "cedula": "1725678901",
+      "edad": 16,
+      "ruta": "La Ecuatoriana - Av. Camilo Ponce Enriquez",
+      "registro_pago": { "fecha_pago": "2026-12-08", "estado": "Atrasado (paso el 5)" }
+    },
+    {
+      "usuario": "Valentina Cedeno",
+      "cedula": "1726789012",
+      "edad": 10,
+      "ruta": "Quitumbe - Av. Lira Nan y Condor Nan",
+      "registro_pago": { "fecha_pago": "2026-12-02", "estado": "Pagado a tiempo (hasta el 5)" }
+    },
+    {
+      "usuario": "Alejandro Zambrano",
+      "cedula": "1727890123",
+      "edad": 15,
+      "ruta": "Chillogallo - Av. Mariscal Sucre y Calle Buena Ventura",
+      "registro_pago": { "fecha_pago": "Sin pago", "estado": "Pendiente (vencido)" }
+    },
+    {
+      "usuario": "Camila Benitez",
+      "cedula": "1728901234",
+      "edad": 11,
+      "ruta": "Las Cuadras - Av. Rumichaca Nan",
+      "registro_pago": { "fecha_pago": "2026-12-04", "estado": "Pagado a tiempo (hasta el 5)" }
+    },
+    {
+      "usuario": "Diego Espinosa",
+      "cedula": "1729012345",
+      "edad": 17,
+      "ruta": "Solanda - Av. Cardenal de la Torre y J",
+      "registro_pago": { "fecha_pago": "2026-12-07", "estado": "Atrasado (paso el 5)" }
+    },
+    {
+      "usuario": "Lucia Andrade",
+      "cedula": "1730123456",
+      "edad": 13,
+      "ruta": "La Gatazo - Av. Teniente Hugo Ortiz",
+      "registro_pago": { "fecha_pago": "2026-12-01", "estado": "Pagado a tiempo (hasta el 5)" }
+    },
+    {
+      "usuario": "Nicolas Guerrero",
+      "cedula": "1731234567",
+      "edad": 9,
+      "ruta": "Mayorista - Av. Ajavi y Calle Hernandez de Giron",
+      "registro_pago": { "fecha_pago": "Sin pago", "estado": "Pendiente (vencido)" }
+    },
+    {
+      "usuario": "Gabriela Salazar",
+      "cedula": "1732345678",
+      "edad": 16,
+      "ruta": "San Bartolo - Av. Maldonado y Calle Urdaneta",
+      "registro_pago": { "fecha_pago": "2026-12-05", "estado": "Pagado a tiempo (hasta el 5)" }
+    }
+  ]
+}

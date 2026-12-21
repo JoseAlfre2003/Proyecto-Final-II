@@ -1,0 +1,74 @@
+{
+  "asistencia": [
+    {
+      "cedula_usuario": "1723456789",
+      "codigo_ruta": "R-01",
+      "fecha": "2026-12-20",
+      "hora_abordaje": "06:32",
+      "estado": "Presente"
+    },
+    {
+      "cedula_usuario": "1724567890",
+      "codigo_ruta": "R-02",
+      "fecha": "2026-12-20",
+      "hora_abordaje": "07:05",
+      "estado": "Presente"
+    },
+    {
+      "cedula_usuario": "1725678901",
+      "codigo_ruta": "R-03",
+      "fecha": "2026-12-20",
+      "hora_abordaje": "06:58",
+      "estado": "Atrasado"
+    },
+    {
+      "cedula_usuario": "1726789012",
+      "codigo_ruta": "R-04",
+      "fecha": "2026-12-20",
+      "hora_abordaje": "06:30",
+      "estado": "Presente"
+    },
+    {
+      "cedula_usuario": "1727890123",
+      "codigo_ruta": "R-05",
+      "fecha": "2026-12-20",
+      "hora_abordaje": "Sin registro",
+      "estado": "Ausente"
+    },
+    {
+      "cedula_usuario": "1728901234",
+      "codigo_ruta": "R-06",
+      "fecha": "2026-12-20",
+      "hora_abordaje": "06:41",
+      "estado": "Presente"
+    },
+    {
+      "cedula_usuario": "1729012345",
+      "codigo_ruta": "R-07",
+      "fecha": "2026-12-20",
+      "hora_abordaje": "07:15",
+      "estado": "Atrasado"
+    },
+    {
+      "cedula_usuario": "1730123456",
+      "codigo_ruta": "R-08",
+      "fecha": "2026-12-20",
+      "hora_abordaje": "06:45",
+      "estado": "Presente"
+    },
+    {
+      "cedula_usuario": "1731234567",
+      "codigo_ruta": "R-09",
+      "fecha": "2026-12-20",
+      "hora_abordaje": "Sin registro",
+      "estado": "Ausente"
+    },
+    {
+      "cedula_usuario": "1732345678",
+      "codigo_ruta": "R-10",
+      "fecha": "2026-12-20",
+      "hora_abordaje": "06:33",
+      "estado": "Presente"
+    }
+  ]
+}

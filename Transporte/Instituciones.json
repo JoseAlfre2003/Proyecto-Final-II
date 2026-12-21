@@ -1,0 +1,18 @@
+{
+  "instituciones": [
+    {
+      "institucion": "Unidad Educativa Central",
+      "cedula_usuario": "1723456789",
+      "destino_inicio": "Guamani - Av. Maldonado y Calle S51",
+      "destino_final": "Campus Principal",
+      "horario": "06:30 - 14:00"
+    },
+    {
+      "institucion": "Instituto Tecnológico del Sur",
+      "cedula_usuario": "1724567890",
+      "destino_inicio": "Caupicho - Av. Leonidas Dubles",
+      "destino_final": "Sede Sur",
+      "horario": "07:00 - 15:30"
+    }
+  ]
+}
