@@ -1,0 +1,12 @@
+{
+  "repositorio": "db",
+  "salida": "consola",
+  "dbUrl": "jdbc:mysql://localhost:3308/transportebd",
+  "dbUsuario": "admin",
+  "dbClave": "admin",
+  "archivoUsuarios": "datos/usuarios.json",
+  "archivoInstituciones": "datos/instituciones.json",
+  "archivoRutas": "datos/rutas.json",
+  "archivoAsistencia": "datos/asistencia.json",
+  "archivoContratoPago": "datos/contrato_pago.json"
+}

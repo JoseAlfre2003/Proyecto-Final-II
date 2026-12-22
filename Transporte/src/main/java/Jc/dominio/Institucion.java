@@ -1,4 +1,5 @@
-package Jc;
+package Jc.dominio;
+
 
 public class Institucion {
 

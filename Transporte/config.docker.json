@@ -1,0 +1,9 @@
+{
+  "repositorio": "json",
+  "salida": "consola",
+  "archivoUsuarios": "/app/datos/usuarios.json",
+  "archivoInstituciones": "/app/datos/instituciones.json",
+  "archivoRutas": "/app/datos/rutas.json",
+  "archivoAsistencia": "/app/datos/asistencia.json",
+  "archivoContratoPago": "/app/datos/contrato_pago.json"
+}

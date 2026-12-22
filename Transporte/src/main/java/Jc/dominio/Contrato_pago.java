@@ -1,4 +1,4 @@
-package Jc;
+package Jc.dominio;
 
 public class Contrato_pago {
 
