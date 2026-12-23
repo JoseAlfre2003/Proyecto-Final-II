@@ -5,4 +5,6 @@ import java.util.List;
 
 public interface UsuarioRepositorio {
     public List<Usuarios> getAll();
+    public boolean grabar(Usuarios u);
 }
+

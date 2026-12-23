@@ -9,18 +9,40 @@ public class Usuarios {
 	private String Edad;
 	private String Ruta;
 	private String Registro_de_pago;
+	private String Estado;
 
 	//Metodo constructor
 
-	public Usuarios(String Usuario, String Cedula, String Edad, String Ruta, String Registro_de_pago) {
-
-		this.Usuario = Usuario;
-		this.Cedula = Cedula;
-		this.Edad = Edad;
-		this.Ruta = Ruta;
-		this.Registro_de_pago = Registro_de_pago;
-
+	public Usuarios(String usuario, String cedula, int edad, String ruta, String registro_de_pago, String estado) {
+		this.Usuario = usuario;
+		this.Cedula = cedula;
+		this.Edad = String.valueOf(edad);
+		this.Ruta = ruta;
+		this.Registro_de_pago = registro_de_pago;
+		this.Estado = estado;
 	}
+
+
+	// Segundo constructor para cuando todos los datos llegan como String (DB y JSON)
+	 public Usuarios(String usuario, String cedula, String edad, String ruta, String registro_de_pago, String estado) {
+		this.Usuario = usuario;
+		this.Cedula = cedula;
+		this.Edad = edad;
+		this.Ruta = ruta;
+		this.Registro_de_pago = registro_de_pago;
+		this.Estado = estado;
+	}
+
+
+		//Metodo constructor 3 (5 Strings - usado por DB y JSON)
+	public Usuarios(String usuario, String cedula, String edad, String ruta, String registro_de_pago) {
+		this.Usuario = usuario;
+		this.Cedula = cedula;
+		this.Edad = edad;
+		this.Ruta = ruta;
+		this.Registro_de_pago = registro_de_pago;
+	}
+
 
 	//Metodo para acceder a los atributos
 
@@ -42,6 +64,10 @@ public class Usuarios {
 
 	public String getRegistro_de_pago() {
 		return this.Registro_de_pago;
+	}
+
+	public String getEstado() {
+		return this.Estado;
 	}
 
 }

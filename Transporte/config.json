@@ -1,6 +1,6 @@
 {
   "repositorio": "db",
-  "salida": "consola",
+  "salida": "ventana",
   "dbUrl": "jdbc:mysql://localhost:3308/transportebd",
   "dbUsuario": "admin",
   "dbClave": "admin",

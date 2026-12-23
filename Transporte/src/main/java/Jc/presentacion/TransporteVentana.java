@@ -1,13 +1,34 @@
 package Jc.presentacion;
 
 import Jc.dominio.*;
+import Jc.infraestructura.UsuarioRepositorio;
 import javax.swing.*;
 import javax.swing.table.DefaultTableModel;
+import java.awt.*;
 import java.util.List;
 
 public class TransporteVentana extends JFrame implements TransporteSalida {
 
+    private UsuarioRepositorio usuarioRepositorio;
+    private DefaultTableModel modUsuarios;
+
+    // Constructor vacío
     public TransporteVentana() {
+        configurarVentana();
+    }
+
+    // Constructor con repositorio
+    public TransporteVentana(UsuarioRepositorio usuarioRepositorio) {
+        this.usuarioRepositorio = usuarioRepositorio;
+        configurarVentana();
+    }
+
+    // Método setter para asignar el repositorio desde App.java
+    public void setUsuarioRepositorio(UsuarioRepositorio usuarioRepositorio) {
+        this.usuarioRepositorio = usuarioRepositorio;
+    }
+
+    private void configurarVentana() {
         setTitle("Sistema de Gestión de Transporte Escolar");
         setSize(900, 500);
         setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
@@ -24,12 +45,19 @@ public class TransporteVentana extends JFrame implements TransporteSalida {
     ) {
         JTabbedPane pestanas = new JTabbedPane();
 
-        // 1. Tabla Usuarios
-        DefaultTableModel modUsuarios = new DefaultTableModel(new String[]{"Usuario", "Cédula", "Edad", "Ruta", "Pago"}, 0);
-        for (Usuarios u : usuarios) {
-            modUsuarios.addRow(new Object[]{u.getUsuario(), u.getCedula(), u.getEdad(), u.getRuta(), u.getRegistro_de_pago()});
-        }
-        pestanas.addTab("Usuarios", new JScrollPane(new JTable(modUsuarios)));
+        // 1. Pestaña Usuarios (Tabla + Botón Nuevo Usuario)
+        JPanel panelUsuarios = new JPanel(new BorderLayout(5, 5));
+        modUsuarios = new DefaultTableModel(new String[]{"Usuario", "Cédula", "Edad", "Ruta", "Pago"}, 0);
+        cargarFilasUsuarios(usuarios);
+
+        JPanel panelSuperiorUsuarios = new JPanel(new FlowLayout(FlowLayout.LEFT));
+        JButton btnNuevoUsuario = new JButton("Nuevo Usuario");
+        btnNuevoUsuario.addActionListener(e -> abrirFormularioUsuario());
+        panelSuperiorUsuarios.add(btnNuevoUsuario);
+
+        panelUsuarios.add(panelSuperiorUsuarios, BorderLayout.NORTH);
+        panelUsuarios.add(new JScrollPane(new JTable(modUsuarios)), BorderLayout.CENTER);
+        pestanas.addTab("Usuarios", panelUsuarios);
 
         // 2. Tabla Instituciones
         DefaultTableModel modInst = new DefaultTableModel(new String[]{"Institución", "Cédula Usuario", "Inicio", "Destino Final", "Horario"}, 0);
@@ -61,5 +89,27 @@ public class TransporteVentana extends JFrame implements TransporteSalida {
 
         add(pestanas);
         setVisible(true);
+    }
+
+    private void cargarFilasUsuarios(List<Usuarios> usuarios) {
+        modUsuarios.setRowCount(0);
+        for (Usuarios u : usuarios) {
+            modUsuarios.addRow(new Object[]{u.getUsuario(), u.getCedula(), u.getEdad(), u.getRuta(), u.getRegistro_de_pago()});
+        }
+    }
+
+    public void refrescarTablaUsuarios() {
+        if (usuarioRepositorio != null) {
+            cargarFilasUsuarios(usuarioRepositorio.getAll());
+        }
+    }
+
+    private void abrirFormularioUsuario() {
+        if (usuarioRepositorio == null) {
+            JOptionPane.showMessageDialog(this, "No se ha configurado el repositorio de usuarios en TransporteVentana.", "Aviso", JOptionPane.WARNING_MESSAGE);
+            return;
+        }
+        FrmUsuarios frm = new FrmUsuarios(usuarioRepositorio, this::refrescarTablaUsuarios);
+        frm.setVisible(true);
     }
 }

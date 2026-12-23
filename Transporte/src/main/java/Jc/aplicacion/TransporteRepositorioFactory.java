@@ -13,6 +13,8 @@ public class TransporteRepositorioFactory {
     public UsuarioRepositorio crearUsuarioRepositorio() {
         if (config.getRepositorio().equalsIgnoreCase("json")) {
             return new UsuarioRepositorioJSON(config.getArchivoUsuarios());
+        } else if (config.getRepositorio().equalsIgnoreCase("txt")) {
+            return new UsuarioRepositorioTXT(config.getArchivoUsuarios());
         } else if (config.getRepositorio().equalsIgnoreCase("db")) {
             return new UsuarioRepositorioDB(config);
         }
@@ -22,6 +24,8 @@ public class TransporteRepositorioFactory {
     public InstitucionRepositorio crearInstitucionRepositorio() {
         if (config.getRepositorio().equalsIgnoreCase("json")) {
             return new InstitucionRepositorioJSON(config.getArchivoInstituciones());
+        } else if (config.getRepositorio().equalsIgnoreCase("txt")) {
+            return new InstitucionRepositorioTXT(config.getArchivoInstituciones());
         } else if (config.getRepositorio().equalsIgnoreCase("db")) {
             return new InstitucionRepositorioDB(config);
         }
@@ -31,6 +35,8 @@ public class TransporteRepositorioFactory {
     public RutaRepositorio crearRutaRepositorio() {
         if (config.getRepositorio().equalsIgnoreCase("json")) {
             return new RutaRepositorioJSON(config.getArchivoRutas());
+        } else if (config.getRepositorio().equalsIgnoreCase("txt")) {
+            return new RutaRepositorioTXT(config.getArchivoRutas());
         } else if (config.getRepositorio().equalsIgnoreCase("db")) {
             return new RutaRepositorioDB(config);
         }
@@ -40,6 +46,8 @@ public class TransporteRepositorioFactory {
     public AsistenciaRepositorio crearAsistenciaRepositorio() {
         if (config.getRepositorio().equalsIgnoreCase("json")) {
             return new AsistenciaRepositorioJSON(config.getArchivoAsistencia());
+        } else if (config.getRepositorio().equalsIgnoreCase("txt")) {
+            return new AsistenciaRepositorioTXT(config.getArchivoAsistencia());
         } else if (config.getRepositorio().equalsIgnoreCase("db")) {
             return new AsistenciaRepositorioDB(config);
         }
@@ -49,6 +57,8 @@ public class TransporteRepositorioFactory {
     public ContratoPagoRepositorio crearContratoPagoRepositorio() {
         if (config.getRepositorio().equalsIgnoreCase("json")) {
             return new ContratoPagoRepositorioJSON(config.getArchivoContratoPago());
+        } else if (config.getRepositorio().equalsIgnoreCase("txt")) {
+            return new ContratoPagoRepositorioTXT(config.getArchivoContratoPago());
         } else if (config.getRepositorio().equalsIgnoreCase("db")) {
             return new ContratoPagoRepositorioDB(config);
         }

@@ -2,6 +2,7 @@ Jc\infraestructura\UsuarioRepositorioDB.class
 Jc\dominio\Usuarios.class
 Jc\infraestructura\UsuarioRepositorio.class
 Jc\infraestructura\InstitucionRepositorioDB.class
+Jc\infraestructura\UsuarioRepositorioTXT.class
 Jc\infraestructura\RutaRepositorio.class
 Jc\aplicacion\TransporteSalidaFactory.class
 Jc\dominio\Contrato_pago.class
@@ -16,6 +17,8 @@ Jc\infraestructura\ContratoPagoRepositorioDB.class
 Jc\dominio\Asistencia.class
 Jc\infraestructura\ContratoPagoRepositorio.class
 Jc\presentacion\TransporteSalida.class
+Jc\presentacion\FrmUsuarios.class
+Jc\infraestructura\ContratoPagoRepositorioTXT.class
 Jc\dominio\Institucion.class
 Jc\presentacion\TransporteConsola.class
 Jc\infraestructura\AsistenciaRepositorioJSON.class
@@ -23,5 +26,8 @@ Jc\infraestructura\ContratoPagoRepositorioJSON.class
 Jc\aplicacion\TransporteRepositorioFactory.class
 Jc\infraestructura\AsistenciaRepositorio.class
 Jc\presentacion\TransporteVentana.class
+Jc\infraestructura\AsistenciaRepositorioTXT.class
 Jc\infraestructura\InstitucionRepositorioJSON.class
 Jc\App.class
+Jc\infraestructura\InstitucionRepositorioTXT.class
+Jc\infraestructura\RutaRepositorioTXT.class

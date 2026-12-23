@@ -1,0 +1,10 @@
+R-01|Linea Sur 1 - Guamani|Guamani - Av. Maldonado y Calle S51|Campus Principal|06:30 - 14:00
+R-02|Linea Sur 2 - Caupicho|Caupicho - Av. Leonidas Dubles|Sede Sur|07:00 - 15:30
+R-03|Linea Sur 3 - La Ecuatoriana|La Ecuatoriana - Av. Camilo Ponce Enriquez|Unidad Educativa Central|06:45 - 14:00
+R-04|Linea Sur 4 - Quitumbe|Quitumbe - Av. Lira Nan y Condor Nan|Unidad Educativa Central|06:30 - 13:30
+R-05|Linea Sur 5 - Chillogallo|Chillogallo - Av. Mariscal Sucre y Calle Buena Ventura|Instituto Tecnológico del Sur|07:00 - 15:00
+R-06|Linea Sur 6 - Las Cuadras|Las Cuadras - Av. Rumichaca Nan|Unidad Educativa Central|06:40 - 14:00
+R-07|Linea Sur 7 - Solanda|Solanda - Av. Cardenal de la Torre y J|Instituto Tecnológico del Sur|07:00 - 15:30
+R-08|Linea Sur 8 - La Gatazo|La Gatazo - Av. Teniente Hugo Ortiz|Unidad Educativa Central|06:45 - 14:00
+R-09|Linea Sur 9 - Mayorista|Mayorista - Av. Ajavi y Calle Hernandez de Giron|Instituto Tecnológico del Sur|07:00 - 15:00
+R-10|Linea Sur 10 - San Bartolo|San Bartolo - Av. Maldonado y Calle Urdaneta|Unidad Educativa Central|06:30 - 14:00
